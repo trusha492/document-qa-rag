@@ -256,8 +256,8 @@ This project demonstrates practical knowledge of:
 
 **Your Name**
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_PROFILE
+- GitHub: https://github.com/trusha492
+- LinkedIn: https://linkedin.com/in/trusha-tembhurne
 
 ## ⭐ Support
 
